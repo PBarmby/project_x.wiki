@@ -5,7 +5,7 @@
 * source list is available in paper
 * attempt to do source IDs (stars, AGN, SNR, XRBs): "Most of the objects identified within the D25 contour of M83 are SNRs, while most of those outside are identified with AGNs/galaxies."
 * do spectral fitting on brightest src
-* compute luminosity functions for XRBs
+* compute luminosity functions for XRBs. Total number after removal of SNRs/bg/fg: about 45 in bulge+nucleus, 100 in disk [can't individually identify AGN from Xray data alone; subtract statistically]
 * important result in section 9.3: cumulative luminosity function suggests that most src are LMXBs, not HMXBs, although the outer bulge LF looks more like HMXBs [distinction is in the LF slope?]
 * last part of section 9.4: discusses the LMXB/M* and HMXB/SFR relation -- summed values for M83 appear to fall off the canonical relation (no discussion on resolved values). Ref to paper by Mineo et al (2012) which looks relevant.
 
