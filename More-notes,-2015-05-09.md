@@ -1,0 +1,13 @@
+Our earlier idea was to do some kind of comparison between resolved SFR/M* and HMXB/LMXB population in particular galaxy, or set of galaxies.
+
+The comparison between resolved M* and LMXB pop was done by Gilfanov (2004; this is the paper that everyone generally references for M*/LMXB). He pointed out that for a single galaxy, you have to do this in a cumulative way (ie compare n(LMXB) at radius <r to M*(<r)) -- not enough objects to do the differential comparison. His modelling of the stellar mass was fairly crude, basically just the K-band light profile, so there might be room for improvement there.
+
+For n(HMXB) as a function of SFR, I haven't found any attempts to do this in a spatially resolved way -- but I'm not sure how interesting this is given that it seems to be pretty well-known that HMXBs are found in SF regions. But maybe this isn't quantified very well - so perhaps the threshold between SF density and HMXB presence, or something about how far HMXBs can drift from their parent regions, is interesting.
+
+Found [this abstract](http://adsabs.harvard.edu/abs/2014fysc.confE..53Z), by Zezas et al:
+"We present results from a systematic study of the X-ray binary (XRB) populations in a sample of nearby late-type galaxies from the Spitzer Infrared Nearby Galaxy Survey (SINGS). We analyze their X-ray luminosity functions (XLF) in order to measure the dependence of its shape on the average age of the stellar populations of the host galaxy. Particularly in the case of M81 by characterizing its X-ray source populations based on their optical counterparts, we disentangle and measure the XLFs of its HMXB and LMXB (field and GC) sub-populations. We also derive scaling relations between the number of X-ray binaries and the star-formation rate and stellar mass, and we compare them with results from X-ray binary population synthesis models."
+
+This is pretty simlar to what we were thinking about. Looks like it is not yet published (conf was in 2014).
+
+We talked about a couple of potential target galaxies: M33 ("dwarf" spiral, depending on who you ask) and M83 ("starburst spiral"). Both have pretty good HST coverage (more systematic in the case of M83) as well as both Chandra and XMM surveys (M33: Tullman et al 09; Williams et al 15; M83: Ducci et al 13, Long et al 14).  Based on who the authors of the various papers are, I suspect that someone else is likely to do the M33 LMXB/HMXB comparison; the people who have done the M83 work seem to be more intersted in supernova remnants than XRBs.
+Hence I'm thinking M83 is a better choice. See "project definition" page for more.. 
