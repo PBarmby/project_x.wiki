@@ -1,5 +1,5 @@
 
-Chandra catalogue:
+Chandra catalogue:\n
 -458 X-ray sources; 729 ks - 6.4x10^35 sensitivity limit
 -378 sources inside the D_25 ellipse; other 80 outside and mostly AGN
 -Have done optical/radio comparisons and found that most identified sources in D_25 were SNRs or LMXBs
