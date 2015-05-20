@@ -2,7 +2,8 @@ In order to match an XRS to a proposed optical counterpart, we'd need to do two 
 
 1. Get a good idea of the relative astrometry between the Chandra and the HST frames - [Chandra's website](http://cxc.harvard.edu/cal/ASPECT/celmon/ ) has a good reference page for the absolute astrometric accuracy (i.e., the distance from the centroid of an observed X-ray source to its observed optical/radio/etc. counterpart). 
 The summary here is useful:
-> "SUMMARY The overall 90% uncertainty circle of Chandra X-ray absolute position has a radius of 0.6 arcsec. The 99% limit on positional accuracy is 0.8 arcsec. The worst case offset is 1.1 arcsec. Performance varies slightly between detectors."
+
+> "SUMMARY The overall 90% uncertainty circle of Chandra X-ray absolute position has a radius of 0.6 arcsec. The >99% limit on positional accuracy is 0.8 arcsec. The worst case offset is 1.1 arcsec. Performance varies slightly >between detectors."
 
 It's important to note that the PSF of Chandra grows non-trivially as you go further off-axis - however, given the coordinates of a potential source, we can use ChaRT and MARX to simulate Chandra's PSF at any location, and obtain an arbitrary confidence level (I've done this before for HRC-I data). In any case, we can be more confident of the astrometry if there are any known matched optical/X-ray sources in the frame we can use as a guide.
 
